@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022"],
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "atomix-core/event": ["./node_modules/atomix-core/dist/events/types"],
+      "atomix-core/mcp": ["./node_modules/atomix-core/dist/types/mcp"],
+      "atomix-core/types": ["./node_modules/atomix-core/dist/types/index"],
+      "atomix-core/internal/*": ["./node_modules/atomix-core/dist/*"]
+    }
+  },
+  "include": ["src/**/*", "test/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "atomix-docs",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "marked": "16.4.2"
+  }
+}

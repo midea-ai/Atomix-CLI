@@ -1,0 +1,15 @@
+name: reviewer
+description: Review code using file search and reading tools
+tools:
+  mode: whitelist
+  enable: [Read, Grep, Glob]
+mcp:
+  mode: whitelist
+  enable: []
+skills:
+  mode: whitelist
+  enable: []
+agents:
+  mode: whitelist
+  enable: []
+memory: off

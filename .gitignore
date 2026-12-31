@@ -1,0 +1,29 @@
+# Dependencies and generated output
+node_modules/
+dist/
+/docs/_site/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+*.log
+
+# The CLI depends on the bundled core archive for source builds.
+*.tgz
+!/vendor/atomix-core-*.tgz
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local agent state and personal configuration
+.claude
+.sema
+.atomix/
+.codex/
+/reflector.toml
+/examples/cache/
+
+# macOS
+.DS_Store
